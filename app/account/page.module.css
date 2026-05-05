@@ -1,0 +1,219 @@
+.page {
+  padding: 6rem 2rem;
+  min-height: 80vh;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  letter-spacing: 2px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.logoutBtn {
+  background: transparent;
+  border: 1px solid var(--border);
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  color: var(--text-primary);
+}
+
+.logoutBtn:hover {
+  background: var(--error);
+  color: #fff;
+  border-color: var(--error);
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+}
+
+.card {
+  background: var(--bg-secondary);
+  padding: 2rem;
+  border-radius: 4px;
+  margin-bottom: 2rem;
+}
+
+.card h3 {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.profileAvatar {
+  width: 80px;
+  height: 80px;
+  background: var(--text-primary);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 auto 1rem;
+}
+
+.userEmail {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.userSince {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.addressBox {
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  background: var(--bg-primary);
+}
+
+.addressBox p {
+  margin: 0 0 0.3rem 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.addressBox p strong {
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.editBtn {
+  margin-top: 1rem;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.addAddressBtn {
+  width: 100%;
+  padding: 1rem;
+  background: transparent;
+  border: 1px dashed var(--border);
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.addAddressBtn:hover {
+  border-color: var(--text-primary);
+  color: var(--text-primary);
+}
+
+.orderTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orderTable th {
+  text-align: left;
+  padding: 1rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.orderTable td {
+  padding: 1.5rem 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+.orderTable a {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.orderTable a:hover {
+  text-decoration: underline;
+}
+
+.statusBadge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.statusBadge.shipped {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.statusBadge.delivered {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.emptyOrders {
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.emptyOrders p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.shopBtn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background: var(--text-primary);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .orderTable th, .orderTable td {
+    padding: 1rem 0.5rem;
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,250 @@
+.page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  margin-top: var(--header-height);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 5rem;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 0.5rem;
+}
+
+.logo span {
+  font-weight: 300;
+}
+
+.tagline {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+.toggle {
+  display: flex;
+  border: 1.5px solid var(--border);
+  margin-bottom: 2.5rem;
+}
+
+.toggle button {
+  flex: 1;
+  padding: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.toggle button.active {
+  background: var(--text-primary);
+  color: #fff;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.field input {
+  border: 1.5px solid var(--border);
+  padding: 0.9rem 1rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: var(--transition);
+}
+
+.field input:focus {
+  border-color: var(--text-primary);
+}
+
+.forgotLink {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  align-self: flex-end;
+  margin-top: -0.5rem;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.forgotLink:hover {
+  color: var(--text-primary);
+}
+
+.errorText {
+  color: var(--error);
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: -0.5rem;
+}
+
+.submitBtn {
+  background: var(--text-primary);
+  color: #fff;
+  padding: 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: var(--transition);
+  margin-top: 0.5rem;
+}
+
+.submitBtn:hover {
+  background: #333;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.googleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  border: 1.5px solid var(--border);
+  padding: 0.9rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.googleBtn:hover {
+  background: var(--bg-secondary);
+  border-color: var(--text-primary);
+}
+
+.switchMode {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 1.5rem;
+}
+
+.switchMode button {
+  font-weight: 600;
+  color: var(--text-primary);
+  text-decoration: underline;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Success State */
+.success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.successIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--success);
+  color: #fff;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success h2 {
+  font-size: 1.5rem;
+}
+
+.success p {
+  color: var(--text-secondary);
+}
+
+.homeLink {
+  font-weight: 600;
+  text-decoration: underline;
+  margin-top: 0.5rem;
+}
+
+/* Visual Side */
+.visual {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+
+.visualOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  display: flex;
+  align-items: flex-end;
+  padding: 4rem;
+}
+
+.visualOverlay blockquote {
+  color: #fff;
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.visualOverlay cite {
+  display: block;
+  font-size: 0.9rem;
+  font-style: normal;
+  opacity: 0.7;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+  .visual {
+    display: none;
+  }
+  .card {
+    padding: 3rem 2rem;
+  }
+}
